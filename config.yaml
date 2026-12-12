@@ -1,0 +1,31 @@
+# AI Signal — public, universal English AI feed
+brand:
+  name: "AI Signal"
+  tagline: "Daily AI Radar, Builder Workflows & GTM Intel — filtered for signal, zero login"
+  short: "Signal over noise for people who build and sell with AI."
+
+site:
+  base_url: "https://ai.volkovs.eu"
+  lang: "en"
+  window_days: 30          # how far back lane pages reach
+  brief_hours: 48          # Today's Brief window (falls back to 7 days if thin)
+  per_lane_page: 180       # max items rendered per lane page
+  per_lane_rss: 40
+
+budget:
+  max_daily_usd: 0.25      # hard cap for one daily run
+  bootstrap_usd: 0.05      # hard cap for the first bootstrap run
+
+llm:
+  provider: vertex
+  model: gemini-3.5-flash-lite
+  thinking: minimal
+  batch_size: 6
+  cards_per_lane: 14
+  prices_per_million:
+    gemini-3.5-flash-lite: {input: 0.30, output: 2.50}
+
+paths:
+  db: data/public.db
+  sources: sources/sources.csv
+  site: site

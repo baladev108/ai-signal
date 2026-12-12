@@ -1,0 +1,247 @@
+id,name,url,type,lang,tags,ingest,feed_url,lanes,official,translated,quality,status,verified_at,note
+1,OpenAI News,https://openai.com/news/,official blog,en,"openai,chatgpt,models",feed,https://openai.com/news/rss.xml,radar,1,0,5,ok,2026-12-12,
+2,OpenAI Developers blog,https://developers.openai.com/blog,official blog,en,"openai,api,agents,codex",feed,https://developers.openai.com/rss.xml,"radar,builders",1,0,4,ok,2026-12-12,
+3,ChatGPT release notes,https://help.openai.com/en/articles/6825453-chatgpt-release-notes,official changelog,en,"chatgpt,features",page,,radar,1,0,5,ok,2026-12-12,
+4,OpenAI API changelog,https://platform.openai.com/docs/changelog,official changelog,en,"openai,api,models",page,,radar,1,0,4,ok,2026-12-12,
+5,Anthropic News (community feed),https://www.anthropic.com/news,official blog,en,"anthropic,claude,models",feed,https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_anthropic_news.xml,"radar,builders",1,0,5,ok,2026-12-12,
+6,Claude (app) release notes,https://support.claude.com/en/articles/12138966-release-notes,official changelog,en,"claude,features",page,,"radar,builders",1,0,5,ok,2026-12-12,
+7,Claude API release notes,https://docs.claude.com/en/release-notes/overview,official changelog,en,"claude,api,models",page,,"radar,builders",1,0,4,ok,2026-12-12,
+8,Anthropic Engineering blog (community feed),https://www.anthropic.com/engineering,official blog,en,"claude code,agents,mcp",feed,https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_anthropic_engineering.xml,"radar,builders",1,0,5,ok,2026-12-12,
+9,Google Keyword: AI,https://blog.google/technology/ai/,official blog,en,"google,gemini,notebooklm",feed,https://blog.google/technology/ai/rss/,radar,1,0,5,ok,2026-12-12,
+10,Google DeepMind blog,https://deepmind.google/discover/blog/,official blog,en,"gemini,deepmind,research",feed,https://deepmind.google/blog/rss.xml,radar,1,0,4,ok,2026-12-12,
+11,Google Developers blog,https://developers.googleblog.com/,official blog,en,"gemini api,ai studio,antigravity,gemini cli",feed,https://developers.googleblog.com/feeds/posts/default,"radar,builders",1,0,5,ok,2026-12-12,
+12,Gemini API changelog,https://ai.google.dev/gemini-api/docs/changelog,official changelog,en,"gemini,api,models",page,,radar,1,0,5,ok,2026-12-12,
+13,Gemini app release notes,https://gemini.google/release-notes/,official changelog,en,"gemini,app,features",page,,radar,1,0,5,ok,2026-12-12,
+14,Google Antigravity changelog,https://antigravity.google/changelog,official changelog,en,"antigravity,agy,gemini,agents",page,,"radar,builders",1,0,5,ok,2026-12-12,
+15,xAI News,https://x.ai/news,official blog,en,"xai,grok,models",page,,radar,1,0,5,ok,2026-12-12,
+16,xAI API release notes,https://docs.x.ai/docs/release-notes,official changelog,en,"xai,grok,api",page,,radar,1,0,5,ok,2026-12-12,
+17,Mistral AI news,https://mistral.ai/news,official blog,en,"mistral,le chat,open models",page,,radar,1,0,4,ok,2026-12-12,
+18,DeepSeek API news,https://api-docs.deepseek.com/updates,official changelog,en,"deepseek,models,pricing",page,,radar,1,0,4,ok,2026-12-12,
+19,Qwen blog,https://qwenlm.github.io/blog/,official blog,en,"qwen,open models,alibaba",feed,https://qwenlm.github.io/blog/index.xml,"radar,builders",1,0,4,ok,2026-12-12,
+20,Moonshot Kimi blog,https://moonshotai.github.io/,official blog,en,"kimi,open models,agents",page,,"radar,builders",1,0,3,ok,2026-12-12,
+21,Perplexity changelog,https://www.perplexity.ai/changelog,official changelog,en,"perplexity,search",page,,radar,1,0,4,http_403,2026-12-12,
+22,Hugging Face blog,https://huggingface.co/blog,official blog,en,"open models,tools",feed,https://huggingface.co/blog/feed.xml,"radar,builders",1,0,4,ok,2026-12-12,
+23,Cursor changelog,https://cursor.com/changelog,official changelog,en,"cursor,agents,coding",feed,https://cursor.com/changelog/rss.xml,"radar,builders",1,0,5,ok,2026-12-12,
+24,GitHub Changelog,https://github.blog/changelog/,official changelog,en,"github,copilot,agents",feed,https://github.blog/changelog/feed/,"radar,builders",1,0,4,ok,2026-12-12,
+25,Cloudflare changelog,https://developers.cloudflare.com/changelog/,official changelog,en,"cloudflare,workers ai,d1",feed,https://developers.cloudflare.com/changelog/rss/index.xml,"radar,builders",1,0,4,ok,2026-12-12,
+26,Cloudflare blog: AI,https://blog.cloudflare.com/tag/ai/,official blog,en,"cloudflare,agents,ai crawlers",feed,https://blog.cloudflare.com/tag/ai/rss/,"radar,builders",1,0,4,ok,2026-12-12,
+27,Netlify changelog,https://www.netlify.com/changelog/,official changelog,en,"netlify,ai gateway,agent runner",feed,https://www.netlify.com/changelog/feed.xml,"radar,builders",1,0,4,ok,2026-12-12,
+28,Apify blog,https://blog.apify.com/,official blog,en,"apify,scraping,actors",feed,https://blog.apify.com/rss/,"radar,builders",1,0,4,ok,2026-12-12,
+29,Apify changelog,https://apify.com/change-log,official changelog,en,"apify,scraping,pricing",page,,"radar,builders",1,0,4,ok,2026-12-12,
+30,Exa changelog,https://docs.exa.ai/changelog,official changelog,en,"exa,search api,agents",page,,"radar,builders",1,0,5,ok,2026-12-12,
+31,Snov.io blog,https://snov.io/blog/,official blog,en,"snov,email outreach,lead gen",page,,"radar,gtm",1,0,4,ok,2026-12-12,
+32,Snov.io release notes / what's new,https://snov.io/knowledgebase/,official changelog,en,"snov,email outreach",page,,"radar,gtm",1,0,4,ok,2026-12-12,
+33,Slack developer changelog,https://docs.slack.dev/changelog/,official changelog,en,"slack,mcp,agents",feed,https://docs.slack.dev/changelog/rss.xml,"radar,builders",1,0,3,ok,2026-12-12,
+34,n8n blog,https://blog.n8n.io/,official blog,en,"n8n,automation,agents",feed,https://blog.n8n.io/rss/,"radar,builders",1,0,4,ok,2026-12-12,
+35,Lovable changelog,https://docs.lovable.dev/changelog,official changelog,en,"lovable,vibe coding",page,,"radar,builders",1,0,3,ok,2026-12-12,
+36,GitHub releases: anthropics/claude-code,https://github.com/anthropics/claude-code/releases,GitHub releases,en,"claude code,agents",feed,https://github.com/anthropics/claude-code/releases.atom,"radar,builders",1,0,5,ok,2026-12-12,
+37,GitHub releases: openai/codex,https://github.com/openai/codex/releases,GitHub releases,en,"codex,agents",feed,https://github.com/openai/codex/releases.atom,"radar,builders",1,0,5,ok,2026-12-12,
+38,GitHub releases: google-gemini/gemini-cli,https://github.com/google-gemini/gemini-cli/releases,GitHub releases,en,"gemini cli,agents",feed,https://github.com/google-gemini/gemini-cli/releases.atom,"radar,builders",1,0,5,ok,2026-12-12,
+39,GitHub releases: modelcontextprotocol/servers,https://github.com/modelcontextprotocol/servers/releases,GitHub releases,en,mcp,feed,https://github.com/modelcontextprotocol/servers/releases.atom,"radar,builders",1,0,4,ok,2026-12-12,
+40,GitHub commits: anthropics/skills,https://github.com/anthropics/skills/commits/main,GitHub releases,en,"skills,claude",feed,https://github.com/anthropics/skills/commits/main.atom,"radar,builders",1,0,4,ok,2026-12-12,
+41,GitHub releases: n8n-io/n8n,https://github.com/n8n-io/n8n/releases,GitHub releases,en,"n8n,automation",feed,https://github.com/n8n-io/n8n/releases.atom,"radar,builders",1,0,3,ok,2026-12-12,
+42,GitHub releases: ollama/ollama,https://github.com/ollama/ollama/releases,GitHub releases,en,local models,feed,https://github.com/ollama/ollama/releases.atom,"radar,builders",1,0,3,ok,2026-12-12,
+43,GitHub releases: browser-use/browser-use,https://github.com/browser-use/browser-use/releases,GitHub releases,en,browser agents,feed,https://github.com/browser-use/browser-use/releases.atom,"radar,builders",1,0,3,ok,2026-12-12,
+44,GitHub releases: cloudflare/agents,https://github.com/cloudflare/agents/releases,GitHub releases,en,"cloudflare,agents",feed,https://github.com/cloudflare/agents/releases.atom,"radar,builders",1,0,4,ok,2026-12-12,
+45,GitHub releases: sst/opencode,https://github.com/sst/opencode/releases,GitHub releases,en,coding agents,feed,https://github.com/sst/opencode/releases.atom,"radar,builders",1,0,3,ok,2026-12-12,
+46,r/LocalLLaMA,https://www.reddit.com/r/LocalLLaMA/,subreddit,en,"open models,local",external,https://www.reddit.com/r/LocalLLaMA/top/.rss?t=day,"builders,community",0,0,5,external,2026-12-12,collected by an external collector (X / Reddit / forum archive)
+47,r/ClaudeAI,https://www.reddit.com/r/ClaudeAI/,subreddit,en,"claude,features",external,https://www.reddit.com/r/ClaudeAI/top/.rss?t=day,"builders,community",0,0,5,external,2026-12-12,collected by an external collector (X / Reddit / forum archive)
+48,r/ClaudeCode,https://www.reddit.com/r/ClaudeCode/,subreddit,en,"claude code,agents",external,https://www.reddit.com/r/ClaudeCode/top/.rss?t=day,"builders,community",0,0,5,external,2026-12-12,collected by an external collector (X / Reddit / forum archive)
+49,r/GeminiAI,https://www.reddit.com/r/GeminiAI/,subreddit,en,"gemini,features",external,https://www.reddit.com/r/GeminiAI/top/.rss?t=day,community,0,0,5,external,2026-12-12,collected by an external collector (X / Reddit / forum archive)
+50,r/google_antigravity,https://www.reddit.com/r/google_antigravity/,subreddit,en,"antigravity,agy",external,https://www.reddit.com/r/google_antigravity/top/.rss?t=day,"builders,community",0,0,4,external,2026-12-12,collected by an external collector (X / Reddit / forum archive)
+51,r/Notebooklm,https://www.reddit.com/r/Notebooklm/,subreddit,en,notebooklm,external,https://www.reddit.com/r/Notebooklm/top/.rss?t=day,community,0,0,3,external,2026-12-12,collected by an external collector (X / Reddit / forum archive)
+52,r/cursor,https://www.reddit.com/r/cursor/,subreddit,en,"cursor,agents",external,https://www.reddit.com/r/cursor/top/.rss?t=day,"builders,community",0,0,5,external,2026-12-12,collected by an external collector (X / Reddit / forum archive)
+53,r/ChatGPTCoding,https://www.reddit.com/r/ChatGPTCoding/,subreddit,en,"coding agents,all tools",external,https://www.reddit.com/r/ChatGPTCoding/top/.rss?t=day,"builders,community",0,0,4,external,2026-12-12,collected by an external collector (X / Reddit / forum archive)
+54,r/vibecoding,https://www.reddit.com/r/vibecoding/,subreddit,en,"vibe coding,non-programmer",external,https://www.reddit.com/r/vibecoding/top/.rss?t=day,"builders,community",0,0,4,external,2026-12-12,collected by an external collector (X / Reddit / forum archive)
+55,r/grok,https://www.reddit.com/r/grok/,subreddit,en,"grok,xai",external,https://www.reddit.com/r/grok/top/.rss?t=day,community,0,0,4,external,2026-12-12,collected by an external collector (X / Reddit / forum archive)
+56,r/AI_Agents,https://www.reddit.com/r/AI_Agents/,subreddit,en,agents,external,https://www.reddit.com/r/AI_Agents/top/.rss?t=day,"builders,community",0,0,4,external,2026-12-12,collected by an external collector (X / Reddit / forum archive)
+57,r/n8n,https://www.reddit.com/r/n8n/,subreddit,en,"n8n,automation",external,https://www.reddit.com/r/n8n/top/.rss?t=day,"builders,community",0,0,4,external,2026-12-12,collected by an external collector (X / Reddit / forum archive)
+58,r/automation,https://www.reddit.com/r/automation/,subreddit,en,automation,external,https://www.reddit.com/r/automation/top/.rss?t=day,"builders,community",0,0,4,external,2026-12-12,collected by an external collector (X / Reddit / forum archive)
+59,r/sales,https://www.reddit.com/r/sales/,subreddit,en,sales,external,https://www.reddit.com/r/sales/top/.rss?t=day,"gtm,community",0,0,4,external,2026-12-12,collected by an external collector (X / Reddit / forum archive)
+60,r/coldemail,https://www.reddit.com/r/coldemail/,subreddit,en,"cold email,outbound",external,https://www.reddit.com/r/coldemail/top/.rss?t=day,"gtm,community",0,0,5,external,2026-12-12,collected by an external collector (X / Reddit / forum archive)
+61,r/salesdevelopment,https://www.reddit.com/r/salesdevelopment/,subreddit,en,"sdr,bdr,outbound",external,https://www.reddit.com/r/salesdevelopment/top/.rss?t=day,"gtm,community",0,0,4,external,2026-12-12,collected by an external collector (X / Reddit / forum archive)
+62,r/gtmengineering,https://www.reddit.com/r/gtmengineering/,subreddit,en,"clay,gtm,outbound",external,https://www.reddit.com/r/gtmengineering/top/.rss?t=day,"gtm,community",0,0,4,external,2026-12-12,collected by an external collector (X / Reddit / forum archive)
+63,r/webscraping,https://www.reddit.com/r/webscraping/,subreddit,en,scraping,external,https://www.reddit.com/r/webscraping/top/.rss?t=day,"builders,community",0,0,4,external,2026-12-12,collected by an external collector (X / Reddit / forum archive)
+64,HN Algolia API (search_by_date),https://hn.algolia.com/api,HN,en,"hn,ai",api,https://hn.algolia.com/api/v1/search_by_date?query=claude&tags=story,community,0,0,5,ok,2026-12-12,
+65,Show HN (AI),https://news.ycombinator.com/show,HN,en,"hn,tools",feed,https://hnrss.org/show?q=AI+agent&points=30,"builders,community",0,0,3,http_502,2026-12-12,
+66,OpenAI Developer Community,https://community.openai.com/,forum,en,"openai,api,forum",feed,https://community.openai.com/top.rss?period=daily,"builders,community",0,0,3,ok,2026-12-12,
+67,Cursor forum: Announcements,https://forum.cursor.com/c/announcements/,forum,en,cursor,feed,https://forum.cursor.com/c/announcements.rss,"builders,community",0,0,4,ok,2026-12-12,
+68,Google AI Developers Forum,https://discuss.ai.google.dev/,forum,en,"gemini,forum",feed,https://discuss.ai.google.dev/top.rss?period=daily,"builders,community",0,0,4,ok,2026-12-12,
+69,n8n community,https://community.n8n.io/,forum,en,"n8n,forum",feed,https://community.n8n.io/top.rss?period=daily,"builders,community",0,0,3,ok,2026-12-12,
+70,Product Hunt,https://www.producthunt.com/,aggregator,en,"new tools,launches",feed,https://www.producthunt.com/feed,community,0,0,3,ok,2026-12-12,
+71,GitHub Trending daily (unofficial RSS),https://github.com/trending,aggregator,en,"github,tools",feed,https://mshibanami.github.io/GitHubTrendingRSS/daily/all.xml,"builders,community",0,0,3,ok,2026-12-12,
+72,OpenRouter models API (new-model detector),https://openrouter.ai/api/v1/models,API,en,"new models,pricing",api,https://openrouter.ai/api/v1/models,"radar,builders",1,0,5,ok,2026-12-12,
+73,Artificial Analysis,https://artificialanalysis.ai/,aggregator,en,"benchmarks,pricing,speed",page,,community,0,0,4,ok,2026-12-12,
+74,Simon Willison's Weblog,https://simonwillison.net/,blog,en,"llm,tools,agents,tricks",feed,https://simonwillison.net/atom/everything/,"builders,community",0,0,5,ok,2026-12-12,
+75,Latent Space,https://www.latent.space/,newsletter,en,"ai engineering,podcast",feed,https://www.latent.space/feed,"builders,community",0,0,5,ok,2026-12-12,
+76,AINews (smol.ai),https://news.smol.ai/,newsletter,en,"daily digest,discord,twitter,reddit",feed,https://news.smol.ai/rss.xml,"builders,community",0,0,5,ok,2026-12-12,
+77,Ben's Bites,https://www.bensbites.com/,newsletter,en,"daily ai,tools",feed,https://www.bensbites.com/feed,community,0,0,4,ok,2026-12-12,
+78,The Rundown AI,https://www.therundown.ai/,newsletter,en,"daily ai,tools,tutorials",feed,https://rss.beehiiv.com/feeds/2R3C6Bt5wj.xml,community,0,0,4,ok,2026-12-12,
+79,TLDR AI,https://tldr.tech/ai,newsletter,en,daily ai,feed,https://tldr.tech/api/rss/ai,community,0,0,4,ok,2026-12-12,
+80,Interconnects (Nathan Lambert),https://www.interconnects.ai/,newsletter,en,"open models,rl",feed,https://www.interconnects.ai/feed,community,0,0,3,ok,2026-12-12,
+81,One Useful Thing (Ethan Mollick),https://www.oneusefulthing.org/,newsletter,en,"use cases,work",feed,https://www.oneusefulthing.org/feed,community,0,0,4,ok,2026-12-12,
+82,Zvi Mowshowitz — Don't Worry About the Vase,https://thezvi.substack.com/,newsletter,en,weekly roundup,feed,https://thezvi.substack.com/feed,community,0,0,3,ok,2026-12-12,
+83,TestingCatalog,https://www.testingcatalog.com/,blog,en,"leaks,unreleased features,chatgpt,claude,gemini",feed,https://www.testingcatalog.com/rss/,"builders,community",0,0,5,ok,2026-12-12,
+84,The Decoder,https://the-decoder.com/,blog,en,"news,models",feed,https://the-decoder.com/feed/,community,0,0,4,ok,2026-12-12,
+85,The Verge AI,https://www.theverge.com/ai-artificial-intelligence,blog,en,"news,consumer",feed,https://www.theverge.com/rss/ai-artificial-intelligence/index.xml,community,0,0,3,ok,2026-12-12,
+86,Clay blog,https://www.clay.com/blog,official blog,en,"clay,gtm,agents",feed,https://www.clay.com/blog/rss.xml,"radar,builders,gtm",1,0,5,ok,2026-12-12,
+87,Instantly blog,https://instantly.ai/blog/,official blog,en,"instantly,cold email,ai sdr",feed,https://instantly.ai/blog/feed/,"radar,gtm",1,0,4,ok,2026-12-12,
+88,Smartlead blog,https://www.smartlead.ai/blog,official blog,en,"smartlead,cold email,ai agents,mcp",page,,"radar,builders,gtm",1,0,4,ok,2026-12-12,
+89,Apollo.io blog,https://www.apollo.io/magazine,official blog,en,"apollo,data,ai",page,,"radar,gtm",1,0,3,ok,2026-12-12,
+90,lemlist blog,https://www.lemlist.com/blog,official blog,en,"lemlist,multichannel",page,,"radar,gtm",1,0,3,ok,2026-12-12,
+91,AI Sales Bench news,https://aisalesbench.com/news/,aggregator,en,"ai sales,pricing,launches",feed,https://aisalesbench.com/news/feed.xml,"gtm,community",0,0,5,ok,2026-12-12,
+92,Outbound Stack Tracker changelog,https://outbound-tracker.com/changelog,aggregator,en,cold email pricing,feed,https://outbound-tracker.com/feed.xml,"gtm,community",0,0,3,ok,2026-12-12,
+93,MCP for GTM newsletter (Buttondown),https://buttondown.com/mcpforgtm,newsletter,en,"gtm,mcp,recipes",feed,https://buttondown.com/mcpforgtm/rss,"builders,gtm,community",0,0,4,ok,2026-12-12,
+94,Cold Outreach newsletter,https://coldoutreach.ai/newsletter/,newsletter,en,"cold email,claude code,gtm",page,,"builders,gtm,community",0,0,3,ok,2026-12-12,
+95,SaaStr,https://www.saastr.com/,blog,en,"ai sdr,saas sales",feed,https://www.saastr.com/feed/,"gtm,community",0,0,3,ok,2026-12-12,
+96,X @jasonlk — Jason Lemkin (SaaStr),https://x.com/jasonlk,X account,en,"ai sdr,sales",x,,"gtm,community",0,0,4,external,2026-12-12,collected by an external collector (X / Reddit / forum archive)
+97,Retell AI changelog,https://www.retellai.com/changelog,official changelog,en,"voice agents,dialer,calling",page,,"radar,builders,gtm",1,0,5,ok,2026-12-12,
+98,Vapi what's new,https://docs.vapi.ai/whats-new,official changelog,en,voice agents,page,,"radar,builders,gtm",1,0,4,ok,2026-12-12,
+99,Vapi blog,https://vapi.ai/blog,official blog,en,voice agents,page,,"radar,builders,gtm",1,0,3,ok,2026-12-12,
+100,ElevenLabs blog,https://elevenlabs.io/blog,official blog,en,"tts,voice agents,stt",feed,https://elevenlabs.io/blog/rss.xml,"radar,builders,gtm",1,0,4,ok,2026-12-12,
+101,ElevenLabs changelog,https://elevenlabs.io/docs/changelog,official changelog,en,"elevenlabs,api",page,,"radar,gtm",1,0,4,ok,2026-12-12,
+102,Bland AI changelog,https://www.bland.ai/changelog,official changelog,en,"voice agents,calling",page,,"radar,builders,gtm",1,0,3,ok,2026-12-12,
+103,Latent Space podcast,https://www.latent.space/podcast,podcast,en,ai engineering,feed,https://api.substack.com/feed/podcast/1084089.rss,"builders,community",0,0,4,ok,2026-12-12,
+104,The Cognitive Revolution,https://www.cognitiverevolution.ai/,podcast,en,"ai,interviews",feed,https://feeds.megaphone.fm/RINTP3108857801,community,0,0,3,ok,2026-12-12,
+105,AI Ranch (YouTube),https://www.youtube.com/@airanch,YouTube,en,"latvia,interviews",feed,https://www.youtube.com/feeds/videos.xml?channel_id=UCEgJMHZL30pAZihQ2kQM_8A,community,0,0,3,ok,2026-12-12,
+106,YouTube: Matthew Berman,https://www.youtube.com/@matthew_berman,YouTube,en,"models,tests",feed,https://www.youtube.com/feeds/videos.xml?channel_id=UCawZsQWqfGSbCI5yjkdVkTA,community,0,0,4,ok,2026-12-12,
+107,YouTube: AI Explained,https://www.youtube.com/@AIExplained-official,YouTube,en,"models,benchmarks",feed,https://www.youtube.com/feeds/videos.xml?channel_id=UCNJ1Ymd5yFuUPtn21xtRbbw,community,0,0,4,ok,2026-12-12,
+108,YouTube: Matt Wolfe,https://www.youtube.com/@mreflow,YouTube,en,"tools,news",feed,https://www.youtube.com/feeds/videos.xml?channel_id=UChpleBmo18P08aKCIgti38g,community,0,0,4,ok,2026-12-12,
+109,YouTube: The AI Advantage,https://www.youtube.com/@TheAIAdvantage,YouTube,en,"tutorials,tools",feed,https://www.youtube.com/feeds/videos.xml?channel_id=UCRJFAp0rewx8kzdhEqDHIlA,community,0,0,4,ok,2026-12-12,
+110,YouTube: Nate Herk | AI Automation,https://www.youtube.com/@NateHerk,YouTube,en,"n8n,automation",feed,https://www.youtube.com/feeds/videos.xml?channel_id=UC2ojq-nuP8ceeHqiroeKhBA,"builders,community",0,0,4,ok,2026-12-12,
+111,YouTube: Cole Medin,https://www.youtube.com/@ColeMedin,YouTube,en,"agents,claude code",feed,https://www.youtube.com/feeds/videos.xml?channel_id=UCMwVTLZIRRUyyVrkjDpn4pA,"builders,community",0,0,4,ok,2026-12-12,
+112,YouTube: Nick Saraev,https://www.youtube.com/@NicholasPuru,YouTube,en,"automation,agency",feed,https://www.youtube.com/feeds/videos.xml?channel_id=UC4FK5DEcMLB3CyJcbJfZEJA,"builders,community",0,0,4,ok,2026-12-12,
+113,YouTube: Greg Isenberg,https://www.youtube.com/@GregIsenberg,YouTube,en,"startup ideas,vibe coding",feed,https://www.youtube.com/feeds/videos.xml?channel_id=UCPjNBjflYl0-HQtUvOx0Ibw,"builders,community",0,0,4,ok,2026-12-12,
+114,YouTube: Fireship,https://www.youtube.com/@Fireship,YouTube,en,dev news,feed,https://www.youtube.com/feeds/videos.xml?channel_id=UC2Xd-TjJByJyK2w1zNwY0zQ,"builders,community",0,0,3,ok,2026-12-12,
+115,YouTube: Sam Witteveen,https://www.youtube.com/@SamWitteveenCode,YouTube,en,"gemini,agents",feed,https://www.youtube.com/feeds/videos.xml?channel_id=UC55ODQSvARtgSyc8ThfiepQ,"builders,community",0,0,4,ok,2026-12-12,
+116,YouTube: IndyDevDan,https://www.youtube.com/@indydevdan,YouTube,en,"claude code,agents",feed,https://www.youtube.com/feeds/videos.xml?channel_id=UC_x36zCEGilGpB1m-V4gmjg,"builders,community",0,0,4,ok,2026-12-12,
+117,YouTube: Jeff Su,https://www.youtube.com/@JeffSu,YouTube,en,productivity,feed,https://www.youtube.com/feeds/videos.xml?channel_id=UCWo4IA01TXzBeGJJKWHOG9g,community,0,0,3,ok,2026-12-12,
+118,YouTube: Anthropic,https://www.youtube.com/@anthropic-ai,YouTube,en,claude,feed,https://www.youtube.com/feeds/videos.xml?channel_id=UCrDwWp7EBBv4NwvScIpBDOA,"builders,community",0,0,4,ok,2026-12-12,
+119,YouTube: OpenAI,https://www.youtube.com/@OpenAI,YouTube,en,"chatgpt,codex",feed,https://www.youtube.com/feeds/videos.xml?channel_id=UCXZCJLdBC09xxGZ6gcdrc6A,"builders,community",0,0,4,ok,2026-12-12,
+120,X @claudeai — Claude,https://x.com/claudeai,X account,en,claude,x,,"builders,community",0,0,5,external,2026-12-12,collected by an external collector (X / Reddit / forum archive)
+121,X @bcherny — Boris Cherny (Claude Code),https://x.com/bcherny,X account,en,claude code,x,,"builders,community",0,0,5,external,2026-12-12,collected by an external collector (X / Reddit / forum archive)
+122,X @alexalbert__ — Alex Albert,https://x.com/alexalbert__,X account,en,claude,x,,"builders,community",0,0,4,external,2026-12-12,collected by an external collector (X / Reddit / forum archive)
+123,X @GeminiApp — Gemini app,https://x.com/GeminiApp,X account,en,gemini,x,,community,0,0,5,external,2026-12-12,collected by an external collector (X / Reddit / forum archive)
+124,X @OfficialLoganK — Logan Kilpatrick,https://x.com/OfficialLoganK,X account,en,"gemini api,ai studio",x,,community,0,0,5,external,2026-12-12,collected by an external collector (X / Reddit / forum archive)
+125,X @GoogleAIStudio — Google AI Studio,https://x.com/GoogleAIStudio,X account,en,ai studio,x,,community,0,0,4,external,2026-12-12,collected by an external collector (X / Reddit / forum archive)
+126,X @joshwoodward — Josh Woodward,https://x.com/joshwoodward,X account,en,"gemini app,notebooklm",x,,community,0,0,4,external,2026-12-12,collected by an external collector (X / Reddit / forum archive)
+127,X @xai — xAI,https://x.com/xai,X account,en,grok,x,,community,0,0,4,external,2026-12-12,collected by an external collector (X / Reddit / forum archive)
+128,X @grok — Grok,https://x.com/grok,X account,en,grok,x,,community,0,0,4,external,2026-12-12,collected by an external collector (X / Reddit / forum archive)
+129,X @deepseek_ai — DeepSeek,https://x.com/deepseek_ai,X account,en,deepseek,x,,community,0,0,4,external,2026-12-12,collected by an external collector (X / Reddit / forum archive)
+130,X @Alibaba_Qwen — Qwen,https://x.com/Alibaba_Qwen,X account,en,qwen,x,,community,0,0,4,external,2026-12-12,collected by an external collector (X / Reddit / forum archive)
+131,X @karpathy — Andrej Karpathy,https://x.com/karpathy,X account,en,"fundamentals,vibe coding",x,,"builders,community",0,0,4,external,2026-12-12,collected by an external collector (X / Reddit / forum archive)
+132,X @btibor91 — Tibor Blaho,https://x.com/btibor91,X account,en,leaks,x,,community,0,0,5,external,2026-12-12,collected by an external collector (X / Reddit / forum archive)
+164,机器之心 Jiqizhixin,https://www.jiqizhixin.com/,blog,zh,"news,research",feed,https://wechat2rss.bestblogs.dev/feed/8d97af31b0de9e48da74558af128a4673d78c9a3.xml,community,0,1,4,ok,2026-12-12,
+165,量子位 QbitAI,https://www.qbitai.com/,blog,zh,news,feed,https://www.qbitai.com/feed,community,0,1,4,ok,2026-12-12,
+169,Zenn: AI topic (JP),https://zenn.dev/topics/ai,blog,ja,"dev,tips",feed,https://zenn.dev/topics/ai/feed,"builders,community",0,1,3,ok,2026-12-12,
+170,Google Workspace Updates (page),https://workspaceupdates.googleblog.com/,official changelog,en,"gmail,sheets,drive,gemini workspace",page,,radar,1,0,4,ok,2026-12-12,
+171,GitHub releases: firecrawl/firecrawl,https://github.com/mendableai/firecrawl/releases,GitHub releases,en,"scraping,llm,atrodu",feed,https://github.com/mendableai/firecrawl/releases.atom,"radar,builders",1,0,3,ok,2026-12-12,
+172,Make.com community (top/day),https://community.make.com/,forum,en,"make,automation",feed,https://community.make.com/top.rss?period=daily,"builders,community",0,0,3,ok,2026-12-12,
+173,Hugging Face forum (top/day),https://discuss.huggingface.co/,forum,en,"open models,forum",feed,https://discuss.huggingface.co/top.rss?period=daily,"builders,community",0,0,2,ok,2026-12-12,
+174,Bluesky: Ethan Mollick,https://bsky.app/profile/emollick.bsky.social,blog,en,"use cases,work",feed,https://bsky.app/profile/emollick.bsky.social/rss,community,0,0,4,ok,2026-12-12,
+175,Bluesky: Simon Willison,https://bsky.app/profile/simonwillison.net,blog,en,"tools,llm",feed,https://bsky.app/profile/simonwillison.net/rss,"builders,community",0,0,3,ok,2026-12-12,
+176,Mastodon sigmoid.social #llm,https://sigmoid.social/tags/llm,forum,en,"llm,fediverse",feed,https://sigmoid.social/tags/llm.rss,community,0,0,3,ok,2026-12-12,
+177,Growth Unhinged (Kyle Poyar),https://www.growthunhinged.com/,newsletter,en,"ai gtm,outbound,pricing",feed,https://www.growthunhinged.com/feed,"gtm,community",0,0,3,ok,2026-12-12,
+189,Qiita: Cursor tag (JP),https://qiita.com/tags/cursor,blog,ja,"cursor,claude code,tips",feed,https://qiita.com/tags/cursor/feed,"builders,community",0,1,3,ok,2026-12-12,
+190,Qiita: ClaudeCode tag (JP),https://qiita.com/tags/claudecode,blog,ja,"claude code,tips",feed,https://qiita.com/tags/claudecode/feed,"builders,community",0,1,3,ok,2026-12-12,
+191,Telnyx release notes,https://telnyx.com/release-notes,official changelog,en,"voice,sip,pricing,latvia numbers",page,,"radar,gtm",1,0,3,ok,2026-12-12,
+192,Groq changelog,https://console.groq.com/docs/changelog,official changelog,en,"free tier,fast inference",page,,"radar,builders",1,0,3,ok,2026-12-12,
+193,Dealfront blog (GDPR B2B lead-gen),https://www.dealfront.com/blog/,official blog,en,"lead gen,eu,gdpr",page,,"radar,gtm",1,0,2,ok,2026-12-12,
+194,Amplitude release notes (Exa fetch),https://amplitude.com/docs/release-notes,official changelog,en,amplitude,page,,"radar,builders",1,0,3,http_404,2026-12-12,
+195,Make.com release notes (Exa fetch),https://www.make.com/en/help/release-notes,official changelog,en,"make,automation",page,,"radar,builders",1,0,2,http_403,2026-12-12,
+196,AnswerOverflow (public Discord archive; via Exa site: search),https://www.answeroverflow.com/,forum,en,"discord,cursor,mcp,n8n",external,,"builders,community",0,0,3,external,2026-12-12,collected by an external collector (X / Reddit / forum archive)
+197,Linux.do (CN dev forum; via Exa),https://linux.do/,forum,zh,"free quotas,api,new models",external,,"builders,community",0,1,3,external,2026-12-12,collected by an external collector (X / Reddit / forum archive)
+199,SeekOut blog,https://www.seekout.com/blog,official blog,en,"job search,recruiting,linkedin,ai",feed,https://www.seekout.com/blog/feed,"radar,gtm",1,0,4,ok,2026-12-12,
+200,Workable resources,https://resources.workable.com/,official blog,en,"hiring,recruiting,job search",feed,https://resources.workable.com/feed,"radar,gtm",1,0,4,ok,2026-12-12,
+201,Hacker News: AI recruiting,https://news.ycombinator.com/newest,forum,en,"job search,recruiting,ai,linkedin",feed,https://hnrss.org/newest?q=AI+recruiting,"gtm,community",0,0,4,http_502,2026-12-12,
+202,HubSpot sales blog,https://blog.hubspot.com/sales,official blog,en,"lead gen,sales,local business",feed,https://blog.hubspot.com/sales/rss.xml,"radar,gtm",1,0,3,ok,2026-12-12,
+203,Search Engine Journal: local search,https://www.searchenginejournal.com/category/local-search/,official blog,en,"local seo,google business,reviews,lead gen",feed,https://www.searchenginejournal.com/category/local-search/feed/,"radar,gtm",1,0,4,ok,2026-12-12,
+204,Whitespark,https://whitespark.ca/,official blog,en,"local seo,google business,reviews",feed,https://whitespark.ca/feed/,"radar,gtm",1,0,4,ok,2026-12-12,
+205,Google Maps blog,https://blog.google/products/maps/,official blog,en,"google maps,local business,reviews",feed,https://blog.google/products/maps/rss/,"radar,gtm",1,0,4,ok,2026-12-12,
+206,Google Search Central,https://developers.google.com/search/blog/,official blog,en,"local seo,google business,search",feed,https://feeds.feedburner.com/blogspot/amDG,"radar,builders,gtm",1,0,4,ok,2026-12-12,
+207,Hugging Face Trending models,https://huggingface.co/models?sort=trending,API,en,"open models,open weights,releases",api,https://huggingface.co/api/trending?type=model,"radar,builders",1,0,5,ok,2026-12-12,
+208,Hugging Face Daily Papers,https://huggingface.co/papers,aggregator,en,"papers,research,models",api,https://huggingface.co/api/daily_papers,"builders,community",0,0,3,ok,2026-12-12,
+209,fal.ai blog,https://blog.fal.ai/,official blog,en,"image,video,audio,models,releases",feed,https://blog.fal.ai/rss/,"radar,builders",1,0,4,ok,2026-12-12,
+210,Replicate blog,https://replicate.com/blog,official blog,en,"image,video,audio,models,releases",feed,https://replicate.com/blog/rss,"radar,builders",1,0,4,ok,2026-12-12,
+211,The AI Daily Brief (podcast),https://aidailybrief.ai/,podcast,en,"daily,releases,business",feed,https://anchor.fm/s/f7cac464/podcast/rss,community,0,0,4,ok,2026-12-12,
+212,No Priors (podcast),https://www.nopriors.com/,podcast,en,"founders,frontier labs,agents",feed,https://feeds.megaphone.fm/nopriors,"builders,community",0,0,3,ok,2026-12-12,
+213,Dwarkesh Podcast,https://www.dwarkesh.com/podcast,podcast,en,"frontier labs,research",feed,https://api.substack.com/feed/podcast/69345.rss,community,0,0,3,ok,2026-12-12,
+214,Last Week in AI,https://lastweekin.ai/,newsletter,en,"weekly,releases",feed,https://lastweekin.ai/feed,community,0,0,3,ok,2026-12-12,
+215,YouTube: The AI Daily Brief,https://www.youtube.com/@AIDailyBrief,YouTube,en,"daily,releases",feed,https://www.youtube.com/feeds/videos.xml?channel_id=UCKelCK4ZaO6HeEI1KQjqzWA,community,0,0,4,ok,2026-12-12,
+216,Google Labs blog,https://blog.google/technology/google-labs/,official blog,en,"google,labs,flow,image,video",feed,https://blog.google/technology/google-labs/rss/,radar,1,0,4,ok,2026-12-12,
+217,Ollama blog,https://ollama.com/blog,official blog,en,"open models,local",feed,https://ollama.com/blog/rss.xml,"radar,builders",1,0,3,ok,2026-12-12,
+218,Clay changelog,https://www.clay.com/changelog,official changelog,en,"clay,gtm,enrichment,outbound,b2b outbound",feed,https://www.clay.com/changelog/rss.xml,"radar,gtm",1,0,5,ok,2026-12-12,
+219,HubSpot Product Blog,https://product.hubspot.com/blog,official blog,en,"hubspot,crm,ai,pipeline,b2b outbound",feed,https://product.hubspot.com/blog/rss.xml,"radar,gtm",1,0,3,ok,2026-12-12,
+220,HubSpot Developer Changelog,https://developers.hubspot.com/changelog,official changelog,en,"hubspot,crm,api,b2b outbound",feed,https://developers.hubspot.com/changelog/rss.xml,"radar,builders,gtm",1,0,3,ok,2026-12-12,
+221,Salesforce News,https://www.salesforce.com/news/,official blog,en,"salesforce,crm,agentforce,ai sdr,b2b outbound",feed,https://www.salesforce.com/news/feed/,"radar,gtm",1,0,3,ok,2026-12-12,
+222,Salesforce blog,https://www.salesforce.com/blog/,official blog,en,"salesforce,crm,sales,ai,b2b outbound",feed,https://www.salesforce.com/blog/feed/,"radar,gtm",1,0,3,ok,2026-12-12,
+223,Close CRM blog,https://www.close.com/blog,official blog,en,"close,crm,pipeline,calling,b2b outbound",feed,https://www.close.com/blog/rss.xml,"radar,gtm",1,0,4,ok,2026-12-12,
+224,Woodpecker blog,https://woodpecker.co/blog/,official blog,en,"cold email,deliverability,outbound,b2b outbound",feed,https://woodpecker.co/blog/feed/,"radar,gtm",1,0,3,ok,2026-12-12,
+225,Reply.io blog,https://reply.io/blog/,official blog,en,"cold email,ai sdr,multichannel,b2b outbound",feed,https://reply.io/blog/feed/,"radar,gtm",1,0,3,ok,2026-12-12,
+226,Saleshandy blog,https://www.saleshandy.com/blog/,official blog,en,"cold email,deliverability,lead gen,b2b outbound",feed,https://www.saleshandy.com/blog/feed/,"radar,gtm",1,0,3,ok,2026-12-12,
+227,Mailshake blog,https://mailshake.com/blog/,official blog,en,"cold email,outreach,calling,b2b outbound",feed,https://mailshake.com/blog/feed/,"radar,gtm",1,0,3,ok,2026-12-12,
+228,Lusha blog,https://www.lusha.com/blog/,official blog,en,"lead gen,b2b data,enrichment,b2b outbound",feed,https://www.lusha.com/blog/feed/,"radar,gtm",1,0,3,ok,2026-12-12,
+229,Cognism blog,https://www.cognism.com/blog,official blog,en,"lead gen,b2b data,eu,gdpr,b2b outbound",feed,https://www.cognism.com/blog/rss.xml,"radar,gtm",1,0,3,ok,2026-12-12,
+230,Hunter blog,https://hunter.io/blog/,official blog,en,"email finder,cold email,lead gen,b2b outbound",feed,https://hunter.io/blog/rss/,"radar,gtm",1,0,3,ok,2026-12-12,
+231,Common Room blog,https://www.commonroom.io/blog/,official blog,en,"signals,gtm,ai sdr,b2b outbound",feed,https://www.commonroom.io/rss.xml,"radar,builders,gtm",1,0,3,ok,2026-12-12,
+232,Zapier blog,https://zapier.com/blog/,official blog,en,"automation,ai agents,crm,b2b outbound",feed,https://zapier.com/blog/feeds/latest/,"radar,builders,gtm",1,0,3,ok,2026-12-12,
+233,Twilio blog,https://www.twilio.com/en-us/blog,official blog,en,"voice,sms,calling,voice agents,b2b outbound",feed,https://www.twilio.com/en-us/blog/feed,"radar,builders,gtm",1,0,3,ok,2026-12-12,
+234,La Growth Machine blog,https://lagrowthmachine.com/blog/,official blog,en,"linkedin,multichannel,outbound,b2b outbound",feed,https://lagrowthmachine.com/feed/,"radar,gtm",1,0,3,ok,2026-12-12,
+235,monday.com blog (CRM),https://monday.com/blog/,official blog,en,"crm,pipeline,automation,b2b outbound",feed,https://monday.com/blog/feed/,"radar,builders,gtm",1,0,2,ok,2026-12-12,
+236,Zoho CRM blog,https://www.zoho.com/blog/crm/,official blog,en,"zoho,crm,pipeline,ai,b2b outbound",feed,https://www.zoho.com/blog/crm/feed,"radar,gtm",1,0,3,ok,2026-12-12,
+237,HN: cold email,https://news.ycombinator.com/newest,HN,en,"cold email,outbound,b2b outbound",feed,https://hnrss.org/newest?q=%22cold+email%22,"gtm,community",0,0,3,http_502,2026-12-12,
+238,HN: AI SDR,https://news.ycombinator.com/newest,HN,en,"ai sdr,outbound,b2b outbound",feed,https://hnrss.org/newest?q=%22AI+SDR%22,"gtm,community",0,0,3,http_502,2026-12-12,
+239,HN: voice agent,https://news.ycombinator.com/newest,HN,en,"voice agents,calling,b2b outbound",feed,https://hnrss.org/newest?q=%22voice+agent%22,"builders,gtm,community",0,0,3,http_502,2026-12-12,
+240,HN: CRM,https://news.ycombinator.com/newest,HN,en,"crm,pipeline,b2b outbound",feed,https://hnrss.org/newest?q=CRM,"gtm,community",0,0,2,http_502,2026-12-12,
+241,30 Minutes to President's Club (podcast),https://www.30mpc.com/,podcast,en,"sales,cold calling,outbound,b2b outbound",feed,https://feeds.megaphone.fm/30mpc,"gtm,community",0,0,4,ok,2026-12-12,
+242,Sales Gravy blog,https://salesgravy.com/blog/,blog,en,"sales,prospecting,cold calling,b2b outbound",feed,https://salesgravy.com/feed/,"gtm,community",0,0,2,ok,2026-12-12,
+243,r/leadgeneration,https://www.reddit.com/r/leadgeneration/,subreddit,en,"lead gen,b2b outbound",external,https://www.reddit.com/r/leadgeneration/top/.rss?t=day,"gtm,community",0,0,3,external,2026-12-12,collected by an external collector (X / Reddit / forum archive)
+244,r/hubspot,https://www.reddit.com/r/hubspot/,subreddit,en,"hubspot,crm,b2b outbound",external,https://www.reddit.com/r/hubspot/top/.rss?t=day,"gtm,community",0,0,3,external,2026-12-12,collected by an external collector (X / Reddit / forum archive)
+245,r/gohighlevel,https://www.reddit.com/r/gohighlevel/,subreddit,en,"gohighlevel,crm,automation,b2b outbound",external,https://www.reddit.com/r/gohighlevel/top/.rss?t=day,"builders,gtm,community",0,0,3,external,2026-12-12,collected by an external collector (X / Reddit / forum archive)
+246,r/Emailmarketing,https://www.reddit.com/r/Emailmarketing/,subreddit,en,"email,deliverability,b2b outbound",external,https://www.reddit.com/r/Emailmarketing/top/.rss?t=day,"gtm,community",0,0,3,external,2026-12-12,collected by an external collector (X / Reddit / forum archive)
+247,r/SaaSSales,https://www.reddit.com/r/SaaSSales/,subreddit,en,"saas sales,outbound,b2b outbound",external,https://www.reddit.com/r/SaaSSales/top/.rss?t=day,"gtm,community",0,0,3,external,2026-12-12,collected by an external collector (X / Reddit / forum archive)
+248,r/CRM,https://www.reddit.com/r/CRM/,subreddit,en,"crm,pipeline,b2b outbound",external,https://www.reddit.com/r/CRM/top/.rss?t=day,"gtm,community",0,0,3,external,2026-12-12,collected by an external collector (X / Reddit / forum archive)
+249,r/SalesOperations,https://www.reddit.com/r/SalesOperations/,subreddit,en,"revops,crm,b2b outbound",external,https://www.reddit.com/r/SalesOperations/top/.rss?t=day,"gtm,community",0,0,3,external,2026-12-12,collected by an external collector (X / Reddit / forum archive)
+250,r/B2BSales,https://www.reddit.com/r/B2BSales/,subreddit,en,"b2b sales,outbound,b2b outbound",external,https://www.reddit.com/r/B2BSales/top/.rss?t=day,"gtm,community",0,0,3,external,2026-12-12,collected by an external collector (X / Reddit / forum archive)
+251,r/LinkedInTips,https://www.reddit.com/r/LinkedInTips/,subreddit,en,"linkedin,outreach,b2b outbound",external,https://www.reddit.com/r/LinkedInTips/top/.rss?t=day,"gtm,community",0,0,3,external,2026-12-12,collected by an external collector (X / Reddit / forum archive)
+252,r/b2b_sales,https://www.reddit.com/r/b2b_sales/,subreddit,en,"b2b sales,outbound,b2b outbound",external,https://www.reddit.com/r/b2b_sales/top/.rss?t=day,"gtm,community",0,0,3,external,2026-12-12,collected by an external collector (X / Reddit / forum archive)
+253,r/AI_Sales,https://www.reddit.com/r/AI_Sales/,subreddit,en,"ai sales,ai sdr,b2b outbound",external,https://www.reddit.com/r/AI_Sales/top/.rss?t=day,"gtm,community",0,0,3,external,2026-12-12,collected by an external collector (X / Reddit / forum archive)
+254,r/revops,https://www.reddit.com/r/revops/,subreddit,en,"revops,crm,pipeline,b2b outbound",external,https://www.reddit.com/r/revops/top/.rss?t=day,"gtm,community",0,0,3,external,2026-12-12,collected by an external collector (X / Reddit / forum archive)
+255,X @clay — Clay,https://x.com/clay,X account,en,"clay,gtm,b2b outbound",x,,"gtm,community",0,0,3,external,2026-12-12,collected by an external collector (X / Reddit / forum archive)
+256,X @clay_gtm — Claymakers (Clay community),https://x.com/clay_gtm,X account,en,"clay,gtm,b2b outbound",x,,"gtm,community",0,0,3,external,2026-12-12,collected by an external collector (X / Reddit / forum archive)
+257,X @kareemamin — Kareem Amin (Clay CEO),https://x.com/kareemamin,X account,en,"clay,gtm,b2b outbound",x,,"gtm,community",0,0,3,external,2026-12-12,collected by an external collector (X / Reddit / forum archive)
+258,X @NickAbraham12 — Nick Abraham (cold email agency),https://x.com/NickAbraham12,X account,en,"cold email,outbound,b2b outbound",x,,"gtm,community",0,0,3,external,2026-12-12,collected by an external collector (X / Reddit / forum archive)
+259,X @raulkaevand — Raul Kaevand (Instantly),https://x.com/raulkaevand,X account,en,"cold email,instantly,b2b outbound",x,,"gtm,community",0,0,3,external,2026-12-12,collected by an external collector (X / Reddit / forum archive)
+260,X @FlorinTatulea — Florin Tatulea (GTM engineer),https://x.com/FlorinTatulea,X account,en,"gtm engineering,outbound,b2b outbound",x,,"gtm,community",0,0,3,external,2026-12-12,collected by an external collector (X / Reddit / forum archive)
+261,X @Vapi_AI — Vapi,https://x.com/Vapi_AI,X account,en,"voice agents,calling,b2b outbound",x,,"builders,gtm,community",0,0,3,external,2026-12-12,collected by an external collector (X / Reddit / forum archive)
+262,X @retellai — Retell AI,https://x.com/retellai,X account,en,"voice agents,calling,b2b outbound",x,,"builders,gtm,community",0,0,3,external,2026-12-12,collected by an external collector (X / Reddit / forum archive)
+263,X @usebland — Bland AI,https://x.com/usebland,X account,en,"voice agents,calling,b2b outbound",x,,"builders,gtm,community",0,0,3,external,2026-12-12,collected by an external collector (X / Reddit / forum archive)
+264,X @heyreach_io — HeyReach,https://x.com/heyreach_io,X account,en,"linkedin,outreach,b2b outbound",x,,"gtm,community",0,0,3,external,2026-12-12,collected by an external collector (X / Reddit / forum archive)
+265,X @InstantlyAI — Instantly.ai,https://x.com/InstantlyAI,X account,en,"cold email,b2b outbound",x,,"gtm,community",0,0,3,external,2026-12-12,collected by an external collector (X / Reddit / forum archive)
+266,X @lemlist — lemlist,https://x.com/lemlist,X account,en,"cold email,multichannel,b2b outbound",x,,"gtm,community",0,0,3,external,2026-12-12,collected by an external collector (X / Reddit / forum archive)
+267,X @smartlead_ai — Smartlead,https://x.com/smartlead_ai,X account,en,"cold email,ai sdr,b2b outbound",x,,"gtm,community",0,0,3,external,2026-12-12,collected by an external collector (X / Reddit / forum archive)
+268,X @attio — Attio,https://x.com/attio,X account,en,"crm,pipeline,b2b outbound",x,,"gtm,community",0,0,3,external,2026-12-12,collected by an external collector (X / Reddit / forum archive)
+269,X @close — Close CRM,https://x.com/close,X account,en,"crm,calling,b2b outbound",x,,"gtm,community",0,0,3,external,2026-12-12,collected by an external collector (X / Reddit / forum archive)
+270,X @pipedrive — Pipedrive,https://x.com/pipedrive,X account,en,"crm,pipeline,b2b outbound",x,,"gtm,community",0,0,3,external,2026-12-12,collected by an external collector (X / Reddit / forum archive)
+271,X @amplemarket — Amplemarket,https://x.com/amplemarket,X account,en,"ai sdr,lead gen,b2b outbound",x,,"gtm,community",0,0,3,external,2026-12-12,collected by an external collector (X / Reddit / forum archive)
+272,X @RelevanceAI_ — Relevance AI,https://x.com/RelevanceAI_,X account,en,"ai agents,gtm,b2b outbound",x,,"builders,gtm,community",0,0,3,external,2026-12-12,collected by an external collector (X / Reddit / forum archive)
+273,X @outreach_io — Outreach,https://x.com/outreach_io,X account,en,"sales engagement,ai,b2b outbound",x,,"gtm,community",0,0,3,external,2026-12-12,collected by an external collector (X / Reddit / forum archive)
+274,X @Salesloft — Salesloft,https://x.com/Salesloft,X account,en,"sales engagement,ai,b2b outbound",x,,"gtm,community",0,0,3,external,2026-12-12,collected by an external collector (X / Reddit / forum archive)
+1001,OpenAI Agents SDK (Python) releases,https://github.com/openai/openai-agents-python,GitHub releases,en,"builders,coding agents",feed,https://github.com/openai/openai-agents-python/releases.atom,"radar,builders",1,0,4,ok,2026-12-12,
+1002,MCP Python SDK releases,https://github.com/modelcontextprotocol/python-sdk,GitHub releases,en,"builders,coding agents",feed,https://github.com/modelcontextprotocol/python-sdk/releases.atom,"radar,builders",1,0,4,ok,2026-12-12,
+1003,MCP TypeScript SDK releases,https://github.com/modelcontextprotocol/typescript-sdk,GitHub releases,en,"builders,coding agents",feed,https://github.com/modelcontextprotocol/typescript-sdk/releases.atom,"radar,builders",1,0,4,ok,2026-12-12,
+1004,LangGraph releases,https://github.com/langchain-ai/langgraph,GitHub releases,en,"builders,coding agents",feed,https://github.com/langchain-ai/langgraph/releases.atom,"radar,builders",1,0,4,ok,2026-12-12,
+1005,CrewAI releases,https://github.com/crewAIInc/crewAI,GitHub releases,en,"builders,coding agents",feed,https://github.com/crewAIInc/crewAI/releases.atom,"radar,builders",1,0,4,ok,2026-12-12,
+1006,PydanticAI releases,https://github.com/pydantic/pydantic-ai,GitHub releases,en,"builders,coding agents",feed,https://github.com/pydantic/pydantic-ai/releases.atom,"radar,builders",1,0,4,ok,2026-12-12,
+1007,Cline releases,https://github.com/cline/cline,GitHub releases,en,"builders,coding agents",feed,https://github.com/cline/cline/releases.atom,"radar,builders",1,0,4,ok,2026-12-12,
+1008,Roo Code releases,https://github.com/RooCodeInc/Roo-Code,GitHub releases,en,"builders,coding agents",feed,https://github.com/RooCodeInc/Roo-Code/releases.atom,"radar,builders",1,0,4,ok,2026-12-12,
+1009,Aider releases,https://github.com/Aider-AI/aider,GitHub releases,en,"builders,coding agents",feed,https://github.com/Aider-AI/aider/releases.atom,"radar,builders",1,0,4,ok,2026-12-12,
+1010,Vercel AI SDK releases,https://github.com/vercel/ai,GitHub releases,en,"builders,coding agents",feed,https://github.com/vercel/ai/releases.atom,"radar,builders",1,0,4,ok,2026-12-12,
+1011,xAI SDK (Python) releases,https://github.com/xai-org/xai-sdk-python,GitHub releases,en,"builders,coding agents",feed,https://github.com/xai-org/xai-sdk-python/releases.atom,"radar,builders",1,0,4,ok,2026-12-12,
+1012,GitHub Blog: AI & ML,https://github.blog/ai-and-ml/,official blog,en,"builders,coding agents",feed,https://github.blog/ai-and-ml/feed/,"radar,builders",1,0,4,ok,2026-12-12,
+1013,Windsurf blog,https://windsurf.com/blog,official blog,en,"builders,coding agents",feed,https://windsurf.com/feed.xml,"radar,builders",1,0,4,ok,2026-12-12,
+1014,Hamel Husain,https://hamel.dev/,blog,en,"builders,coding agents",feed,https://hamel.dev/index.xml,"builders,community",0,0,4,ok,2026-12-12,
+1015,Chip Huyen,https://huyenchip.com/,blog,en,"builders,coding agents",feed,https://huyenchip.com/feed.xml,"builders,community",0,0,4,ok,2026-12-12,
+1016,swyx,https://www.swyx.io/,blog,en,"builders,coding agents",feed,https://www.swyx.io/rss.xml,"builders,community",0,0,4,ok,2026-12-12,
+1017,Eugene Yan,https://eugeneyan.com/,blog,en,"builders,coding agents",feed,https://eugeneyan.com/rss/,"builders,community",0,0,4,ok,2026-12-12,
+1018,Addy Osmani — Elevate,https://addyo.substack.com/,newsletter,en,"builders,coding agents",feed,https://addyo.substack.com/feed,"builders,community",0,0,4,ok,2026-12-12,
