@@ -1,0 +1,75 @@
+name: Refresh feed and deploy
+
+# 05:00 and 17:00 UTC = 07:00 and 19:00 in Riga in winter (EET, UTC+2); 08:00 and 20:00 in summer (EEST, UTC+3).
+# GitHub cron is UTC-only and may start a few minutes late.
+on:
+  schedule:
+    - cron: "0 5 * * *"
+    - cron: "0 17 * * *"
+  workflow_dispatch:
+
+concurrency:
+  group: refresh
+  cancel-in-progress: false
+
+permissions:
+  contents: write   # only used to save data/public.db to the "data" branch
+
+env:
+  CLOUDFLARE_ACCOUNT_ID: 9042f0464f7f870543c4d368e73ee3d3
+  AISIGNAL_ENV_FILE: /dev/null
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - run: pip install -r requirements.txt
+
+      - name: 'Restore state (data/public.db from the "data" branch)'
+        shell: bash
+        run: |
+          mkdir -p data
+          if git ls-remote --exit-code --heads origin data >/dev/null 2>&1; then
+            git fetch --depth=1 origin data
+            git show FETCH_HEAD:public.db > data/public.db
+            echo "state restored: $(du -h data/public.db | cut -f1)"
+          else
+            echo "no state branch yet: bootstrapping from an empty database"
+          fi
+
+      - name: 'Fetch (RSS direct + pages via Nimble Extract), classify, cards, export'
+        env:
+          NIMBLE_API_KEY: ${{ secrets.NIMBLE_API_KEY }}
+          VERTEX_API_KEY: ${{ secrets.VERTEX_API_KEY }}
+        shell: bash
+        run: python -m aisignal daily 2>&1 | { grep -v "HTTP Request" || true; } | cut -c1-400
+
+      - name: Quality gate
+        run: python -m pytest -q
+
+      - name: 'Save state (orphan "data" branch, one commit, force-pushed: no history bloat)'
+        shell: bash
+        run: |
+          git config user.name "ai-signal-bot"
+          git config user.email "ai-signal-bot@users.noreply.github.com"
+          cp data/public.db /tmp/public.db
+          git checkout --orphan data_snapshot
+          git reset --quiet
+          cp /tmp/public.db public.db
+          git add -f public.db
+          git commit -q -m "state: $(date -u +%Y-%m-%dT%H:%MZ)"
+          git push --force origin data_snapshot:data
+
+      - name: Deploy to Cloudflare Pages
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+        shell: bash
+        run: npx --yes wrangler@4 pages deploy site --project-name ai-signal-feed --branch main --commit-dirty=true 2>&1 | tail -4

@@ -16,6 +16,9 @@ budget:
   max_daily_usd: 0.25      # hard cap for one daily run
   bootstrap_usd: 0.05      # hard cap for the first bootstrap run
 
+nimble:                    # page sources only (RSS stays direct and free); key from NIMBLE_API_KEY env
+  max_calls_per_run: 60    # hard cap; 1 call = 1 Extract request (driver vx6, no render)
+
 llm:
   provider: vertex
   model: gemini-3.5-flash-lite

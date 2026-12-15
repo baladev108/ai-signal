@@ -26,6 +26,9 @@ CREATE TABLE IF NOT EXISTS en_cards(
   item_id INTEGER PRIMARY KEY, title_en TEXT, summary_en TEXT, takeaway_en TEXT, practical INTEGER,
   model TEXT, cost_usd REAL, created_at TEXT
 );
+CREATE TABLE IF NOT EXISTS page_seen(
+  source_id INTEGER, guid TEXT, first_seen TEXT, PRIMARY KEY(source_id, guid)
+);
 CREATE TABLE IF NOT EXISTS runs(
   id INTEGER PRIMARY KEY AUTOINCREMENT, kind TEXT, started_at TEXT, finished_at TEXT,
   items_new INTEGER DEFAULT 0, cards INTEGER DEFAULT 0, cost_usd REAL DEFAULT 0, note TEXT

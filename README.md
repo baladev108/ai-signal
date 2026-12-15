@@ -114,3 +114,13 @@ the source is then dropped from `sources/sources.csv` on the next build.
 ## License
 
 [MIT](LICENSE)
+
+## Automation (GitHub Actions)
+
+`.github/workflows/refresh.yml` runs twice a day (05:00 and 17:00 UTC) and on demand: it restores `data/public.db` from the
+`data` branch, fetches RSS/Atom/GitHub-release feeds directly and changelog/blog pages through the
+[Nimble Extract API](https://docs.nimbleway.com/nimble-sdk/web-tools/extract/quickstart) (cheapest call: plain HTTP driver, markdown, no rendering,
+at most 60 calls per run), writes English cards with Vertex AI under a hard USD cap, rebuilds the static site, runs the tests,
+saves the database back to the `data` branch (one force-pushed commit, no history growth) and deploys to Cloudflare Pages.
+
+Repository secrets (Settings → Secrets and variables → Actions): `NIMBLE_API_KEY`, `VERTEX_API_KEY`, `CLOUDFLARE_API_TOKEN` (Account → Cloudflare Pages → Edit).
